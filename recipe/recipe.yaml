@@ -1,5 +1,5 @@
 context:
-  version: "0.2.1"
+  version: "0.2.2"
 
 recipe:
   name: pytoniq_core-split
@@ -7,7 +7,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/p/pytoniq-core/pytoniq_core-${{ version }}.tar.gz
-  sha256: 00b802d74dfb03bbc7d6cf994087e6ba287c6718d124ebe91b2e8ad2d2a83d75
+  sha256: ae949f3ae04bcc34ab24c59afa7b3addcfbe1e5a810d638ecc136cd0a63646ea
   patches:
     # Requested changes upstream: https://github.com/yungwine/pytoniq-core/issues/31
     - use-nacl-crypto_scalarmult-cyphers.py.patch
